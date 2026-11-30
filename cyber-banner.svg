@@ -1,0 +1,194 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="100%" height="260">
+  <defs>
+    
+    <pattern id="pcbGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.8" fill="#1e293b" opacity="0.6" />
+    </pattern>
+
+    
+    <linearGradient id="chipGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#161b22" />
+      <stop offset="100%" stop-color="#0d1117" />
+    </linearGradient>
+
+    
+    <filter id="pulseGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2.2" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <clipPath id="boardClip">
+      <rect width="900" height="260" rx="12" />
+    </clipPath>
+  </defs>
+
+  <style>
+    @keyframes flowOut {
+      0% { stroke-dashoffset: 320; }
+      100% { stroke-dashoffset: 0; }
+    }
+    @keyframes flowIn {
+      0% { stroke-dashoffset: 0; }
+      100% { stroke-dashoffset: 320; }
+    }
+    @keyframes ledBlink {
+      0%, 45% { opacity: 1; }
+      50%, 100% { opacity: 0.2; }
+    }
+
+    .trace-base {
+      fill: none;
+      stroke: #1e293b;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+    .pulse-cyan {
+      fill: none;
+      stroke: #38bdf8;
+      stroke-width: 2.2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      stroke-dasharray: 28 292;
+      filter: url(#pulseGlow);
+      animation: flowOut 3.2s linear infinite;
+    }
+    .pulse-green {
+      fill: none;
+      stroke: #34d399;
+      stroke-width: 2.2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      stroke-dasharray: 24 296;
+      filter: url(#pulseGlow);
+      animation: flowIn 3.8s linear infinite;
+    }
+    .led-1 { animation: ledBlink 1.8s infinite; }
+    .led-2 { animation: ledBlink 2.4s infinite 0.6s; }
+
+    .chip-title {
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+      font-weight: 800;
+      letter-spacing: 5px;
+    }
+    .chip-sub {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-weight: 600;
+      letter-spacing: 1.4px;
+    }
+  </style>
+
+  <g clip-path="url(#boardClip)">
+    
+    <rect width="900" height="260" fill="#0d1117" />
+    <rect width="900" height="260" fill="url(#pcbGrid)" />
+
+    
+    
+    <path class="trace-base" d="M 275 95 L 210 95 L 175 60 L 65 60" />
+    <path class="trace-base" d="M 275 115 L 190 115 L 160 85 L 95 85 L 70 110 L 25 110" />
+    <path class="trace-base" d="M 275 135 L 145 135 L 120 160 L 45 160" />
+    <path class="trace-base" d="M 275 155 L 205 155 L 165 195 L 85 195" />
+    <path class="trace-base" d="M 275 170 L 225 170 L 185 210 L 135 210" />
+
+    
+    <path class="trace-base" d="M 625 95 L 690 95 L 725 60 L 835 60" />
+    <path class="trace-base" d="M 625 115 L 710 115 L 740 85 L 805 85 L 830 110 L 875 110" />
+    <path class="trace-base" d="M 625 135 L 755 135 L 780 160 L 855 160" />
+    <path class="trace-base" d="M 625 155 L 695 155 L 735 195 L 815 195" />
+    <path class="trace-base" d="M 625 170 L 675 170 L 715 210 L 765 210" />
+
+    
+    <path class="trace-base" d="M 380 72 L 380 42 L 350 18" />
+    <path class="trace-base" d="M 450 72 L 450 22" />
+    <path class="trace-base" d="M 520 72 L 520 42 L 550 18" />
+    <path class="trace-base" d="M 380 188 L 380 218 L 350 242" />
+    <path class="trace-base" d="M 450 188 L 450 238" />
+    <path class="trace-base" d="M 520 188 L 520 218 L 550 242" />
+
+    
+    
+    <path class="pulse-cyan" d="M 275 95 L 210 95 L 175 60 L 65 60" />
+    <path class="pulse-green" d="M 275 115 L 190 115 L 160 85 L 95 85 L 70 110 L 25 110" style="animation-delay: -1.1s;" />
+    <path class="pulse-cyan" d="M 275 135 L 145 135 L 120 160 L 45 160" style="animation-delay: -2.2s;" />
+    <path class="pulse-green" d="M 275 155 L 205 155 L 165 195 L 85 195" style="animation-delay: -0.6s;" />
+    <path class="pulse-cyan" d="M 275 170 L 225 170 L 185 210 L 135 210" style="animation-delay: -1.7s;" />
+
+    
+    <path class="pulse-green" d="M 625 95 L 690 95 L 725 60 L 835 60" style="animation-delay: -0.4s;" />
+    <path class="pulse-cyan" d="M 625 115 L 710 115 L 740 85 L 805 85 L 830 110 L 875 110" style="animation-delay: -1.9s;" />
+    <path class="pulse-green" d="M 625 135 L 755 135 L 780 160 L 855 160" style="animation-delay: -0.9s;" />
+    <path class="pulse-cyan" d="M 625 155 L 695 155 L 735 195 L 815 195" style="animation-delay: -2.6s;" />
+    <path class="pulse-green" d="M 625 170 L 675 170 L 715 210 L 765 210" style="animation-delay: -1.4s;" />
+
+    
+    <g fill="#0d1117" stroke="#334155" stroke-width="2">
+      
+      <circle cx="65" cy="60" r="4.5" />
+      <circle cx="25" cy="110" r="4.5" />
+      <circle cx="45" cy="160" r="4.5" />
+      <circle cx="85" cy="195" r="4.5" />
+      <circle cx="135" cy="210" r="4.5" />
+      
+      <circle cx="835" cy="60" r="4.5" />
+      <circle cx="875" cy="110" r="4.5" />
+      <circle cx="855" cy="160" r="4.5" />
+      <circle cx="815" cy="195" r="4.5" />
+      <circle cx="765" cy="210" r="4.5" />
+      
+      <circle cx="350" cy="18" r="4" />
+      <circle cx="450" cy="22" r="4" />
+      <circle cx="550" cy="18" r="4" />
+      <circle cx="350" cy="242" r="4" />
+      <circle cx="450" cy="238" r="4" />
+      <circle cx="550" cy="242" r="4" />
+    </g>
+
+    
+    
+    <g fill="#475569">
+      
+      <rect x="267" y="92" width="8" height="6" rx="1" />
+      <rect x="267" y="112" width="8" height="6" rx="1" />
+      <rect x="267" y="132" width="8" height="6" rx="1" />
+      <rect x="267" y="152" width="8" height="6" rx="1" />
+      <rect x="267" y="167" width="8" height="6" rx="1" />
+      
+      <rect x="625" y="92" width="8" height="6" rx="1" />
+      <rect x="625" y="112" width="8" height="6" rx="1" />
+      <rect x="625" y="132" width="8" height="6" rx="1" />
+      <rect x="625" y="152" width="8" height="6" rx="1" />
+      <rect x="625" y="167" width="8" height="6" rx="1" />
+      
+      <rect x="377" y="64" width="6" height="8" rx="1" />
+      <rect x="447" y="64" width="6" height="8" rx="1" />
+      <rect x="517" y="64" width="6" height="8" rx="1" />
+      <rect x="377" y="188" width="6" height="8" rx="1" />
+      <rect x="447" y="188" width="6" height="8" rx="1" />
+      <rect x="517" y="188" width="6" height="8" rx="1" />
+    </g>
+
+    
+    <rect x="275" y="72" width="350" height="116" rx="10" fill="url(#chipGrad)" stroke="#30363d" stroke-width="2" />
+    <rect x="283" y="80" width="334" height="100" rx="6" fill="none" stroke="#1e293b" stroke-width="1" />
+
+    
+    <circle cx="296" cy="93" r="3" fill="#334155" />
+    <circle class="led-1" cx="592" cy="93" r="2.8" fill="#34d399" filter="url(#pulseGlow)" />
+    <circle class="led-2" cx="604" cy="93" r="2.8" fill="#38bdf8" filter="url(#pulseGlow)" />
+
+    
+    <text x="450" y="134" text-anchor="middle" fill="#f1f5f9" font-size="30" class="chip-title">
+      ARISTYO2006
+    </text>
+    <text x="450" y="158" text-anchor="middle" fill="#38bdf8" font-size="11" class="chip-sub">
+      RUNNING ON HOPES, DREAMS &amp; 2GB RAM
+    </text>
+
+    
+    <rect x="1" y="1" width="898" height="258" rx="12" fill="none" stroke="#21262d" stroke-width="1.5" />
+  </g>
+</svg>
