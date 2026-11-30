@@ -51,3 +51,11 @@
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=Aristyo2006&show_icons=true&bg_color=0d1117&border_color=21262d&title_color=38bdf8&icon_color=34d399&text_color=c9d1d9&ring_color=38bdf8" alt="GitHub Stats" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aristyo2006&layout=compact&bg_color=0d1117&border_color=21262d&title_color=38bdf8&text_color=c9d1d9" alt="Top Languages" />
 </div>
+
+---
+
+<h3 align="center">🧊 3D Contribution Graph</h3>
+
+<div align="center">
+  <img src="./profile-3d-contrib/profile-night-green.svg" width="100%" alt="3D Contribution Graph" />
+</div>
